@@ -49,4 +49,16 @@ npm run test
 
 # Contributing
 
+## Environment
+
+### VS Code
+
+```
+For ease, a *.code-workspace configuration file is provided to conform with the project's standards.
+```
+
+If using VS Code, it's recommended that you install the ESLint and Vetur extensions for the workspace. Vetur will enable Vue support and ESLint will make it easy to conform to the project's coding standards.
+
+Go to File > Preferences > Settings > Workspace > Extensions > Vetur and uncheck `Format: Enable` to prevent Vetur from trying to run its own formatters. Then go up to ESLint and set `Eslint > Code Actions On Save: Mode` to `all` to automatically fix ESLint issues on file save.
+
 // TODO
